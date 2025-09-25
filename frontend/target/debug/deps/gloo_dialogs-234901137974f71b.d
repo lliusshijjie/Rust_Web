@@ -1,0 +1,5 @@
+C:\Users\10424\Desktop\note\Rust\Rust_Web\frontend\target\debug\deps\gloo_dialogs-234901137974f71b.d: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\gloo-dialogs-0.2.0\src\lib.rs
+
+C:\Users\10424\Desktop\note\Rust\Rust_Web\frontend\target\debug\deps\libgloo_dialogs-234901137974f71b.rmeta: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\gloo-dialogs-0.2.0\src\lib.rs
+
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\gloo-dialogs-0.2.0\src\lib.rs:

@@ -1,0 +1,13 @@
+{
+  "name": "educational-frontend",
+  "version": "0.1.0",
+  "description": "教务管理系统前端",
+  "scripts": {
+    "dev": "trunk serve --open",
+    "build": "trunk build --release",
+    "css:build": "tailwindcss -i ./input.css -o ./assets/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.3.0"
+  }
+}

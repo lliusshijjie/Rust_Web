@@ -1,0 +1,9 @@
+C:\Users\10424\Desktop\note\Rust\Rust_Web\backend\target\debug\deps\socket2-74357990ee4d9885.d: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\socket2-0.6.0\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\socket2-0.6.0\src\sockaddr.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\socket2-0.6.0\src\socket.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\socket2-0.6.0\src\sockref.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\socket2-0.6.0\src\sys\windows.rs
+
+C:\Users\10424\Desktop\note\Rust\Rust_Web\backend\target\debug\deps\libsocket2-74357990ee4d9885.rmeta: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\socket2-0.6.0\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\socket2-0.6.0\src\sockaddr.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\socket2-0.6.0\src\socket.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\socket2-0.6.0\src\sockref.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\socket2-0.6.0\src\sys\windows.rs
+
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\socket2-0.6.0\src\lib.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\socket2-0.6.0\src\sockaddr.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\socket2-0.6.0\src\socket.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\socket2-0.6.0\src\sockref.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\socket2-0.6.0\src\sys\windows.rs:

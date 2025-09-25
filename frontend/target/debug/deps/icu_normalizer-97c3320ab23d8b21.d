@@ -1,0 +1,8 @@
+C:\Users\10424\Desktop\note\Rust\Rust_Web\frontend\target\debug\deps\icu_normalizer-97c3320ab23d8b21.d: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\icu_normalizer-2.0.0\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\icu_normalizer-2.0.0\src\properties.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\icu_normalizer-2.0.0\src\provider.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\icu_normalizer-2.0.0\src\uts46.rs
+
+C:\Users\10424\Desktop\note\Rust\Rust_Web\frontend\target\debug\deps\libicu_normalizer-97c3320ab23d8b21.rmeta: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\icu_normalizer-2.0.0\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\icu_normalizer-2.0.0\src\properties.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\icu_normalizer-2.0.0\src\provider.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\icu_normalizer-2.0.0\src\uts46.rs
+
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\icu_normalizer-2.0.0\src\lib.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\icu_normalizer-2.0.0\src\properties.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\icu_normalizer-2.0.0\src\provider.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\icu_normalizer-2.0.0\src\uts46.rs:

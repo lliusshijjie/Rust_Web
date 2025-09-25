@@ -1,0 +1,10 @@
+C:\Users\10424\Desktop\note\Rust\Rust_Web\frontend\target\debug\deps\version_check-3259637637d7b130.d: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\version.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\channel.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\date.rs
+
+C:\Users\10424\Desktop\note\Rust\Rust_Web\frontend\target\debug\deps\libversion_check-3259637637d7b130.rlib: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\version.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\channel.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\date.rs
+
+C:\Users\10424\Desktop\note\Rust\Rust_Web\frontend\target\debug\deps\libversion_check-3259637637d7b130.rmeta: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\version.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\channel.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\date.rs
+
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\lib.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\version.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\channel.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\version_check-0.9.5\src\date.rs:

@@ -1,0 +1,9 @@
+C:\Users\10424\Desktop\note\Rust\Rust_Web\frontend\target\wasm32-unknown-unknown\debug\deps\wasm_bindgen_futures-485fc5f90a3798b2.d: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\wasm-bindgen-futures-0.4.51\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\wasm-bindgen-futures-0.4.51\src\queue.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\wasm-bindgen-futures-0.4.51\src\task\singlethread.rs
+
+C:\Users\10424\Desktop\note\Rust\Rust_Web\frontend\target\wasm32-unknown-unknown\debug\deps\libwasm_bindgen_futures-485fc5f90a3798b2.rlib: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\wasm-bindgen-futures-0.4.51\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\wasm-bindgen-futures-0.4.51\src\queue.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\wasm-bindgen-futures-0.4.51\src\task\singlethread.rs
+
+C:\Users\10424\Desktop\note\Rust\Rust_Web\frontend\target\wasm32-unknown-unknown\debug\deps\libwasm_bindgen_futures-485fc5f90a3798b2.rmeta: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\wasm-bindgen-futures-0.4.51\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\wasm-bindgen-futures-0.4.51\src\queue.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\wasm-bindgen-futures-0.4.51\src\task\singlethread.rs
+
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\wasm-bindgen-futures-0.4.51\src\lib.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\wasm-bindgen-futures-0.4.51\src\queue.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\wasm-bindgen-futures-0.4.51\src\task\singlethread.rs:

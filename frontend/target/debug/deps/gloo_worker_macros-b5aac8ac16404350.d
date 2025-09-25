@@ -1,0 +1,8 @@
+C:\Users\10424\Desktop\note\Rust\Rust_Web\frontend\target\debug\deps\gloo_worker_macros-b5aac8ac16404350.d: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\gloo-worker-macros-0.1.0\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\gloo-worker-macros-0.1.0\src\oneshot.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\gloo-worker-macros-0.1.0\src\reactor.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\gloo-worker-macros-0.1.0\src\worker_fn.rs
+
+C:\Users\10424\Desktop\note\Rust\Rust_Web\frontend\target\debug\deps\gloo_worker_macros-b5aac8ac16404350.dll: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\gloo-worker-macros-0.1.0\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\gloo-worker-macros-0.1.0\src\oneshot.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\gloo-worker-macros-0.1.0\src\reactor.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\gloo-worker-macros-0.1.0\src\worker_fn.rs
+
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\gloo-worker-macros-0.1.0\src\lib.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\gloo-worker-macros-0.1.0\src\oneshot.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\gloo-worker-macros-0.1.0\src\reactor.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\gloo-worker-macros-0.1.0\src\worker_fn.rs:

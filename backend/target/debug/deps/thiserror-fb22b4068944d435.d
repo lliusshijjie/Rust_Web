@@ -1,0 +1,10 @@
+C:\Users\10424\Desktop\note\Rust\Rust_Web\backend\target\debug\deps\thiserror-fb22b4068944d435.d: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\aserror.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\display.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\var.rs
+
+C:\Users\10424\Desktop\note\Rust\Rust_Web\backend\target\debug\deps\libthiserror-fb22b4068944d435.rlib: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\aserror.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\display.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\var.rs
+
+C:\Users\10424\Desktop\note\Rust\Rust_Web\backend\target\debug\deps\libthiserror-fb22b4068944d435.rmeta: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\aserror.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\display.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\var.rs
+
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\lib.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\aserror.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\display.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\thiserror-2.0.16\src\var.rs:

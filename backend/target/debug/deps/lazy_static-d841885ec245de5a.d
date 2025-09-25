@@ -1,0 +1,6 @@
+C:\Users\10424\Desktop\note\Rust\Rust_Web\backend\target\debug\deps\lazy_static-d841885ec245de5a.d: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\lazy_static-1.5.0\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\lazy_static-1.5.0\src\inline_lazy.rs
+
+C:\Users\10424\Desktop\note\Rust\Rust_Web\backend\target\debug\deps\liblazy_static-d841885ec245de5a.rmeta: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\lazy_static-1.5.0\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\lazy_static-1.5.0\src\inline_lazy.rs
+
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\lazy_static-1.5.0\src\lib.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\lazy_static-1.5.0\src\inline_lazy.rs:

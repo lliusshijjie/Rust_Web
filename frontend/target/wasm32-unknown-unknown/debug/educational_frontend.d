@@ -1,0 +1,1 @@
+C:\Users\10424\Desktop\My_project\note\Rust\Rust_Web\frontend\target\wasm32-unknown-unknown\debug\educational_frontend.wasm: C:\Users\10424\Desktop\My_project\note\Rust\Rust_Web\frontend\src\full_app.rs C:\Users\10424\Desktop\My_project\note\Rust\Rust_Web\frontend\src\lib.rs

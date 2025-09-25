@@ -1,0 +1,1 @@
+{"rustc":3062648155896360161,"features":"","declared_features":"","target":0,"profile":0,"path":0,"deps":[[11176364336753726272,"build_script_build",false,11187420241972526088]],"local":[{"RerunIfChanged":{"output":"debug\\build\\prettyplease-c4c2e6007a72ce1e\\output","paths":["build.rs"]}}],"rustflags":[],"config":0,"compile_kind":0}

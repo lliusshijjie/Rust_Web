@@ -1,0 +1,12 @@
+C:\Users\10424\Desktop\note\Rust\Rust_Web\backend\target\debug\deps\utoipa_swagger_ui-f55831da4c8e9a8a.d: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\utoipa-swagger-ui-6.0.0\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\utoipa-swagger-ui-6.0.0\src\actix.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\utoipa-swagger-ui-6.0.0\src\axum.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\utoipa-swagger-ui-6.0.0\src\oauth.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\utoipa-swagger-ui-6.0.0\src\rocket.rs C:\Users\10424\Desktop\note\Rust\Rust_Web\backend\target\debug\build\utoipa-swagger-ui-89c41a0797e24fc7\out/embed.rs
+
+C:\Users\10424\Desktop\note\Rust\Rust_Web\backend\target\debug\deps\libutoipa_swagger_ui-f55831da4c8e9a8a.rmeta: C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\utoipa-swagger-ui-6.0.0\src\lib.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\utoipa-swagger-ui-6.0.0\src\actix.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\utoipa-swagger-ui-6.0.0\src\axum.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\utoipa-swagger-ui-6.0.0\src\oauth.rs C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\utoipa-swagger-ui-6.0.0\src\rocket.rs C:\Users\10424\Desktop\note\Rust\Rust_Web\backend\target\debug\build\utoipa-swagger-ui-89c41a0797e24fc7\out/embed.rs
+
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\utoipa-swagger-ui-6.0.0\src\lib.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\utoipa-swagger-ui-6.0.0\src\actix.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\utoipa-swagger-ui-6.0.0\src\axum.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\utoipa-swagger-ui-6.0.0\src\oauth.rs:
+C:\Users\10424\.cargo\registry\src\mirrors.tuna.tsinghua.edu.cn-e791a3f93f26854f\utoipa-swagger-ui-6.0.0\src\rocket.rs:
+C:\Users\10424\Desktop\note\Rust\Rust_Web\backend\target\debug\build\utoipa-swagger-ui-89c41a0797e24fc7\out/embed.rs:
+
+# env-dep:OUT_DIR=C:\\Users\\10424\\Desktop\\note\\Rust\\Rust_Web\\backend\\target\\debug\\build\\utoipa-swagger-ui-89c41a0797e24fc7\\out
